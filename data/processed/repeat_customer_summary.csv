@@ -1,0 +1,3 @@
+customer_type,customer_count,total_orders,total_revenue_gbp,customer_percentage,revenue_contribution_percentage,average_customer_value_gbp,average_order_value_gbp
+Repeat,2893,17794,8301929.2700000005,67.09183673469387,94.35904423045754,2869.660998963014,466.557787456446
+One-time,1419,1419,496304.474,32.90816326530612,5.640955769542465,349.75650035236083,349.75650035236083

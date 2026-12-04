@@ -1,0 +1,7 @@
+customer_segment,customers,churned_customers,historical_churn_pct
+Hibernating,1025,907,88.49
+At Risk,700,528,75.43
+Champions,1084,0,0.00
+Loyal Customers,315,0,0.00
+Need Attention,679,0,0.00
+Potential Loyalists,509,0,0.00
